@@ -1,0 +1,13 @@
+# Arquivos de sistema e temporários
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Logs
+*.log
+
+# Pastas de IDE e agentes (caso criadas localmente)
+.gemini/
+.agents/
+.vscode/
+.idea/
